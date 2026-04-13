@@ -1,0 +1,114 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-f5ebdc15457944623624.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.28"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "openMP",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "openMP::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-openMP-Debug-aab053e3fd2fd29f1278.json",
+					"name" : "openMP",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "p2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-p2-Debug-df1858f602f16cc6828f.json",
+					"name" : "p2",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "p3::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-p3-Debug-58197d3ac8721a7ae1f4.json",
+					"name" : "p3",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "p4::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-p4-Debug-f344faf45f8a32d8e7e5.json",
+					"name" : "p4",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "p5::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-p5-Debug-c0f8fd3867d87102b17a.json",
+					"name" : "p5",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "p6::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-p6-Debug-74f5cec778505f18cdda.json",
+					"name" : "p6",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "p7::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-p7-Debug-362fde701e278ff9d51f.json",
+					"name" : "p7",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/Users/aleksandy/\u041c\u043e\u0438 \u0444\u0430\u0439\u043b\u044b/\u0423\u0447\u0435\u0431\u0430/\u0423\u0447\u0435\u0431\u0430 2025-2026 (4)/\u0418\u0421\u0420\u041f\u041e/openMP/cmake-build-debug",
+		"source" : "/Users/aleksandy/\u041c\u043e\u0438 \u0444\u0430\u0439\u043b\u044b/\u0423\u0447\u0435\u0431\u0430/\u0423\u0447\u0435\u0431\u0430 2025-2026 (4)/\u0418\u0421\u0420\u041f\u041e/openMP"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<div id="WebGL-output" style="width:100vw; height:100vh; border:2px solid black;"></div>
+
+<div>
+    <label>Тип:
+        <select id="shape-type">
+            <option value="cube">Куб</option>
+            <option value="sphere">Сфера</option>
+            <option value="icosahedron">Икосаэдр</option>
+        </select>
+    </label>
+
+
+    <label>X: <input type="number" id="pos-x" value="0"></label>
+    <label>Y: <input type="number" id="pos-y" value="3"></label>
+    <label>Z: <input type="number" id="pos-z" value="0"></label>
+
+    <label>Размер: <input type="number" id="size" value="4"></label>
+
+    <button id="add-shape">Добавить</button>
+</div>
+
+
+<div>
+    <legend>Удалить фигуру</legend>
+
+    <select id="shape-list"></select>
+    <button id="remove-shape">Удалить</button>
+</div>
+
+<script type="module" src="/js/main.js"></script>
+</body>
+</html>

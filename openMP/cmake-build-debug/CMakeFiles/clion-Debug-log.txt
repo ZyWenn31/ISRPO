@@ -1,0 +1,4 @@
+/Applications/CLion.app/Contents/bin/cmake/mac/aarch64/bin/cmake -DCMAKE_BUILD_TYPE=Debug -DCMAKE_MAKE_PROGRAM=/Applications/CLion.app/Contents/bin/ninja/mac/aarch64/ninja -G Ninja -S "/Users/aleksandy/Мои файлы/Учеба/Учеба 2025-2026 (4)/ИСРПО/openMP" -B "/Users/aleksandy/Мои файлы/Учеба/Учеба 2025-2026 (4)/ИСРПО/openMP/cmake-build-debug"
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /Users/aleksandy/Мои файлы/Учеба/Учеба 2025-2026 (4)/ИСРПО/openMP/cmake-build-debug
